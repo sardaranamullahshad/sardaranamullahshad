@@ -1,16 +1,17 @@
-## Hi there 👋
+# Sardar Anam Ullah Shad
 
-<!--
-**sardaranamullahshad/sardaranamullahshad** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder of [CROZAX](https://crozax.com)**, a finance and markets platform built in Lahore, Pakistan.
 
-Here are some ideas to get you started:
+I design, build and run CROZAX myself: finance and markets news several times a day, live gold, silver and currency rates with sources, an economic calendar, a free trading journal, 35+ calculators and a trading academy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I work on
+
+CROZAX website and its free public rates API (gold, silver and USD/PKR for Pakistan).
+
+Open data: [crozaxcom/crozax-open-data](https://github.com/crozaxcom/crozax-open-data), daily market data and an article category classifier.
+
+Data science on Kaggle: [kaggle.com/crozax](https://www.kaggle.com/crozax).
+
+## Find me
+
+[Website author page](https://crozax.com/author/sardar-anam-ullah-shad) · [LinkedIn](https://www.linkedin.com/in/sardar-anam-ullah-shad) · [X](https://x.com/sardaranamullah) · [Muck Rack](https://muckrack.com/sardar-anam-ullah-shad) · [Crunchbase](https://www.crunchbase.com/person/sardar-anam-ullah-shad) · [Medium](https://medium.com/@sardaranamullahshad)
