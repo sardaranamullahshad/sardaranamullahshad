@@ -10,7 +10,7 @@ CROZAX website and its free public rates API (gold, silver and USD/PKR for Pakis
 
 Open data: [crozaxcom/crozax-open-data](https://github.com/crozaxcom/crozax-open-data), daily market data and an article category classifier.
 
-Data science on Kaggle: [kaggle.com/crozax](https://www.kaggle.com/crozax).
+Data science on Kaggle: [kaggle.com/sardaranamullah](https://www.kaggle.com/sardaranamullah).
 
 ## Find me
 
